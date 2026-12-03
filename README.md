@@ -210,9 +210,3 @@ npm run build
 ## 🛡️ Disclaimer
 
 This application is for **educational purposes only**. AI-generated analysis does not constitute financial advice. Always conduct your own research before making investment decisions. Past performance does not guarantee future results.
-
----
-
-## 📝 License
-
-MIT — Final Year Project · 2025
